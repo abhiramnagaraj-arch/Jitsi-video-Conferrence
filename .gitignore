@@ -1,0 +1,9 @@
+*.bak
+*.swp
+.env*
+docker-compose.override.yml
+log-analyser/grafana
+**/.DS_Store
+**/.idea
+.git_backup
+.git_jitsi_original
