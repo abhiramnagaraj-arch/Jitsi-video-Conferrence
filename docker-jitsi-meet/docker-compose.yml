@@ -16,7 +16,11 @@ services:
             - ./web/rootfs/defaults/custom-interface_config.js:/config/custom-interface_config.js:Z
             - ./web/rootfs/defaults/head.html:/usr/share/jitsi-meet/head.html:Z
             - ./web/rootfs/defaults/title.html:/usr/share/jitsi-meet/title.html:Z
-            - ./logos/rediff-logo.png:/usr/share/jitsi-meet/images/watermark.svg:Z
+            - ./images/rediff-logo.png:/usr/share/jitsi-meet/images/rediff-logo.png:Z
+            - ./images/rediff-logo.png:/usr/share/jitsi-meet/images/watermark.svg:Z
+            - ./images/rediff-logo.png:/usr/share/jitsi-meet/images/watermark.png:Z
+            - ./images/rediff-logo.png:/usr/share/jitsi-meet/images/jitsilogo.png:Z
+            - ./images/rediff-logo.png:/usr/share/jitsi-meet/images/logo-deep-linking.png:Z
             - ./images/rediff-bg.png:/usr/share/jitsi-meet/images/rediff-bg.png:Z
 
         labels:
